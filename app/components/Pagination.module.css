@@ -1,0 +1,34 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.button {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #ef5350;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, cursor 0.15s ease;
+}
+
+.button:disabled {
+  background-color: #eee;
+  color: #999;
+  cursor: not-allowed;
+  border-color: #ccc;
+}
+
+.button:not(:disabled):hover {
+  background-color: #d32f2f;
+}
+
+.pageNumber {
+  font-weight: 700;
+  font-size: 15px;
+}

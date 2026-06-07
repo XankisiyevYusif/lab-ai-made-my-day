@@ -19,3 +19,157 @@
   cursor: pointer;
   color: #555;
 }
+
+.content {
+  position: relative;
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.image {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+}
+
+.name {
+  text-transform: capitalize;
+  font-size: 26px;
+  margin: 8px 0 4px;
+}
+
+.id {
+  color: #9aa0a6;
+  font-weight: 600;
+}
+
+.details {
+  margin-top: 16px;
+  text-align: left;
+}
+
+.types {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.typeBadge {
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+/* Pokemon Type Backgrounds */
+.normal { background-color: #A8A77A; }
+.fire { background-color: #EE8130; }
+.water { background-color: #6390F0; }
+.electric { background-color: #F7D02C; }
+.grass { background-color: #7AC74C; }
+.ice { background-color: #96D9D6; }
+.fighting { background-color: #C22E28; }
+.poison { background-color: #A33EA1; }
+.ground { background-color: #E2BF65; }
+.flying { background-color: #A98FF3; }
+.psychic { background-color: #F95587; }
+.bug { background-color: #A6B91A; }
+.rock { background-color: #B6A136; }
+.ghost { background-color: #735797; }
+.dragon { background-color: #6F35FC; }
+.steel { background-color: #B7B7CE; }
+.fairy { background-color: #D685AD; }
+.dark { background-color: #705746; }
+
+.infoRow {
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+.statsTitle {
+  margin-top: 16px;
+  margin-bottom: 8px;
+  font-size: 18px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 4px;
+}
+
+.statRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 4px 0;
+  border-bottom: 1px dashed #f0f0f0;
+}
+
+.statName {
+  text-transform: capitalize;
+  color: #555;
+}
+
+.statValue {
+  font-weight: 700;
+}
+
+/* Loading Detail Skeleton */
+.skeletonContainer {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  width: 100%;
+}
+
+.skeletonBadgeContainer {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  width: 100%;
+}
+
+.skeletonBadge {
+  width: 70px;
+  height: 24px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loadingDetail 1.5s infinite ease-in-out;
+}
+
+.skeletonTextRow {
+  height: 16px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loadingDetail 1.5s infinite ease-in-out;
+}
+
+.skeletonTextShort {
+  width: 50%;
+}
+
+.skeletonTextMedium {
+  width: 70%;
+}
+
+.skeletonTextLong {
+  width: 90%;
+}
+
+@keyframes loadingDetail {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
